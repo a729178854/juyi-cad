@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>SolidWorks.Interop.swconst</id>
+    <version>32.1.0</version>
+    <title>SolidWorks API (swconst)</title>
+    <authors>avidesk</authors>
+    <owners>Dassault Systèmes</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>SolidWorks API (swconst)
+Version 2024 SP1</description>
+  </metadata>
+</package>

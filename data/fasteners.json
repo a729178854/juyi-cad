@@ -1,0 +1,74 @@
+{
+  "_warning": "本文件为结构模板。型号命名、底孔直径、最小板厚、孔到边距离等数值必须以供应商规格书（如 PEM 官方样本）为准后再投入生产使用。未经验证的条目已标记 verified:false，插件在识别到未验证条目时应给出提示。",
+  "_schema": "code / type / standard / thread / material / sheetThicknessRange / holeDiameter / holeTolerance / centerToEdgeMin",
+  "version": "0.1.0-draft",
+  "updated": "2026-10-23",
+  "unit": "mm",
+  "series": [
+    {
+      "code": "S-M3-0",
+      "type": "nut",
+      "standard": "PEM S",
+      "thread": "M3",
+      "material": "steel",
+      "sheetThicknessMin": null,
+      "sheetThicknessMax": null,
+      "holeDiameter": null,
+      "holeTolerance": null,
+      "centerToEdgeMin": null,
+      "verified": false,
+      "note": "占位条目，请按规格书填写全部数值"
+    },
+    {
+      "code": "CLS-M4-1",
+      "type": "nut",
+      "standard": "PEM CLS",
+      "thread": "M4",
+      "material": "stainless",
+      "sheetThicknessMin": null,
+      "sheetThicknessMax": null,
+      "holeDiameter": null,
+      "holeTolerance": null,
+      "centerToEdgeMin": null,
+      "verified": false,
+      "note": "占位条目，请按规格书填写全部数值"
+    },
+    {
+      "code": "SO-M3-6",
+      "type": "standoff",
+      "standard": "PEM SO",
+      "thread": "M3",
+      "length": 6,
+      "material": "steel",
+      "sheetThicknessMin": null,
+      "sheetThicknessMax": null,
+      "holeDiameter": null,
+      "holeTolerance": null,
+      "centerToEdgeMin": null,
+      "verified": false,
+      "note": "占位条目，请按规格书填写全部数值"
+    }
+  ],
+  "holeClassRules": [
+    {
+      "rule": "round_hole",
+      "match": "圆孔，直径在 fasteners 表中匹配到 holeDiameter",
+      "action": "标记为压铆底孔并记录型号"
+    },
+    {
+      "rule": "threaded_hole",
+      "match": "存在螺纹标注的孔",
+      "action": "归类为螺纹孔，工序建议：攻丝"
+    },
+    {
+      "rule": "countersunk_hole",
+      "match": "带沉头锥面的孔",
+      "action": "归类为沉孔，工序建议：沉头加工"
+    },
+    {
+      "rule": "obround_hole",
+      "match": "腰形孔 / 长圆孔",
+      "action": "归类为腰孔，工序建议：激光或数控冲"
+    }
+  ]
+}

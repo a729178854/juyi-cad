@@ -1,0 +1,63 @@
+{
+  "_comment": "折弯系数表。示例值仅供参考，必须按厂内模具与材料实测校准后才能投入使用。",
+  "_schema": "material + thickness + vDieWidth + angle -> kFactor | bendDeduction",
+  "version": "0.1.0-draft",
+  "updated": "2026-10-23",
+  "unit": "mm",
+  "rules": [
+    {
+      "material": "SPCC",
+      "thickness": 1.0,
+      "vDieWidth": 8,
+      "angle": 90,
+      "kFactor": 0.40,
+      "bendDeduction": 1.7,
+      "verified": false,
+      "note": "示例值，需实测校准"
+    },
+    {
+      "material": "SPCC",
+      "thickness": 1.5,
+      "vDieWidth": 12,
+      "angle": 90,
+      "kFactor": 0.40,
+      "bendDeduction": 2.6,
+      "verified": false,
+      "note": "示例值，需实测校准"
+    },
+    {
+      "material": "SPCC",
+      "thickness": 2.0,
+      "vDieWidth": 16,
+      "angle": 90,
+      "kFactor": 0.42,
+      "bendDeduction": 3.4,
+      "verified": false,
+      "note": "示例值，需实测校准"
+    },
+    {
+      "material": "SUS304",
+      "thickness": 1.5,
+      "vDieWidth": 12,
+      "angle": 90,
+      "kFactor": 0.45,
+      "bendDeduction": 2.8,
+      "verified": false,
+      "note": "不锈钢回弹大，示例值需实测校准"
+    },
+    {
+      "material": "AL5052",
+      "thickness": 2.0,
+      "vDieWidth": 16,
+      "angle": 90,
+      "kFactor": 0.45,
+      "bendDeduction": 3.2,
+      "verified": false,
+      "note": "铝板示例值，需实测校准"
+    }
+  ],
+  "fallback": {
+    "kFactor": 0.42,
+    "note": "未匹配到规则时的兜底值，应在日志中告警"
+  }
+}

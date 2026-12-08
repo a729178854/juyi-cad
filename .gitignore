@@ -1,0 +1,58 @@
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+build/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## Build outputs
+*.dll
+*.pdb
+*.cache
+*.tlog
+
+## NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+
+## Test results
+[Tt]est[Rr]esult*/
+*.trx
+
+## User configuration
+*.local.json
+
+## OS
+Thumbs.db
+desktop.ini
+
+## Temporary SolidWorks files
+~$*
+*.swp
+
+# ---------------------------------------------------------------------------
+# 以下为开源必需的例外（必须在通用规则之后声明）
+# ---------------------------------------------------------------------------
+
+# SolidWorks 互操作程序集：构建必需，仓库内自带，避免使用者安装 SW API SDK
+!src/libs/**
+!src/libs/**/*.dll
+
+# 强名称密钥：仅用于开发期强名称签名（regasm /codebase 要求强名称程序集），
+# 便于 clone 后直接编译；不是发布签名证书。
+!src/JuyiSheetMetal.snk
+
+# 资源与图标
+!assets/**

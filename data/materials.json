@@ -1,0 +1,44 @@
+{
+  "_comment": "材料库。密度为物理常数可直接采用；K 因子与最小折弯半径为经验默认值，需按厂内实际工艺校准。",
+  "version": "0.1.0-draft",
+  "updated": "2026-10-23",
+  "unit": "mm / g-per-cm3",
+  "materials": [
+    {
+      "code": "SPCC",
+      "name": "冷轧钢板",
+      "density": 7.85,
+      "defaultKFactor": 0.40,
+      "minBendRadiusFactor": 1.0,
+      "minBendRadiusFactorNote": "相对板厚的倍数，经验值需校准",
+      "verified": false
+    },
+    {
+      "code": "SECC",
+      "name": "镀锌钢板",
+      "density": 7.85,
+      "defaultKFactor": 0.40,
+      "minBendRadiusFactor": 1.0,
+      "minBendRadiusFactorNote": "相对板厚的倍数，经验值需校准",
+      "verified": false
+    },
+    {
+      "code": "SUS304",
+      "name": "不锈钢 304",
+      "density": 7.93,
+      "defaultKFactor": 0.45,
+      "minBendRadiusFactor": 1.0,
+      "minBendRadiusFactorNote": "不锈钢回弹大，经验值需校准",
+      "verified": false
+    },
+    {
+      "code": "AL5052",
+      "name": "铝板 5052",
+      "density": 2.68,
+      "defaultKFactor": 0.45,
+      "minBendRadiusFactor": 0.5,
+      "minBendRadiusFactorNote": "铝板延展性差异大，经验值需校准",
+      "verified": false
+    }
+  ]
+}
