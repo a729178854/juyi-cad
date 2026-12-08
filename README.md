@@ -2,13 +2,24 @@
 
 面向钣金设计 / 拆图 / 工艺整理场景的 SolidWorks 插件。
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.8-blue.svg)](https://dotnet.microsoft.com/)
+[![Platform](https://img.shields.io/badge/platform-x64-lightgrey.svg)](#)
+
 | 项 | 值 |
 | --- | --- |
 | 插件显示名 | 巨逸钣金插件 |
 | 程序集前缀 | `JuyiSheetMetal` |
-| 项目根目录 | `F:/WINDSURF文件/JuyiSheetMetal`（英文路径，规避 MSBuild / regasm 编码问题） |
+| 项目根目录 | 建议放在**纯英文路径**下（规避 MSBuild / regasm 编码问题） |
 | 技术栈 | C# · .NET Framework 4.8 · x64 · xCAD.NET |
 | 宿主 | SolidWorks 2020 – 2026 |
+
+## 获取代码
+
+```bash
+git clone https://github.com/a729178854/juyi-cad.git
+cd juyi-cad
+```
 
 ## 为什么根目录用英文
 
@@ -68,3 +79,7 @@ tools/unregister.bat
 - [ ] M1 里程碑功能
 
 详细计划与验收标准见 [`docs/01-项目计划.md`](docs/01-项目计划.md)。
+
+## 许可
+
+本项目采用 [MIT License](LICENSE) 开源。
